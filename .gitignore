@@ -1,0 +1,4 @@
+# Public documentation only. Keep device dumps and metadata outside Git.
+*
+!.gitignore
+!README.md
